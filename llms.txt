@@ -1,0 +1,51 @@
+# Sondajespt — Uberlandia
+
+> Geotechnical engineering services in Uberlandia, Brasil.
+
+## Services
+- [Ancoragens](https://uberlandia.sondajespt.com/ancoragens/)
+- [Cbr Viario](https://uberlandia.sondajespt.com/cbr-viario/)
+- [Colunas Brita](https://uberlandia.sondajespt.com/colunas-brita/)
+- [Densidade Cone Areia](https://uberlandia.sondajespt.com/densidade-cone-areia/)
+- [Ensaio Cpt](https://uberlandia.sondajespt.com/ensaio-cpt/)
+- [Ensaios Proctor](https://uberlandia.sondajespt.com/ensaios-proctor/)
+- [Escavacoes](https://uberlandia.sondajespt.com/escavacoes/)
+- [Escavacoes Profundas](https://uberlandia.sondajespt.com/escavacoes-profundas/)
+- [Estabilidade Taludes](https://uberlandia.sondajespt.com/estabilidade-taludes/)
+- [Estacas](https://uberlandia.sondajespt.com/estacas/)
+- [Fundacoes](https://uberlandia.sondajespt.com/fundacoes/)
+- [Geotecnia Viaria](https://uberlandia.sondajespt.com/geotecnia-viaria/)
+- [Granulometria](https://uberlandia.sondajespt.com/granulometria/)
+- [Injecoes](https://uberlandia.sondajespt.com/injecoes/)
+- [Investigacao](https://uberlandia.sondajespt.com/investigacao/)
+- [Isolamento Sismico](https://uberlandia.sondajespt.com/isolamento-sismico/)
+- [Lab In Situ](https://uberlandia.sondajespt.com/lab-in-situ/)
+- [Laboratorio](https://uberlandia.sondajespt.com/laboratorio/)
+- [Limites Atterberg](https://uberlandia.sondajespt.com/limites-atterberg/)
+- [Liquefacao](https://uberlandia.sondajespt.com/liquefacao/)
+- [Masw](https://uberlandia.sondajespt.com/masw/)
+- [Melhoramento](https://uberlandia.sondajespt.com/melhoramento/)
+- [Microzoneamento Sismico](https://uberlandia.sondajespt.com/microzoneamento-sismico/)
+- [Monitoramento Escavacoes](https://uberlandia.sondajespt.com/monitoramento-escavacoes/)
+- [Muros Contencao](https://uberlandia.sondajespt.com/muros-contencao/)
+- [Pavimento Flexivel](https://uberlandia.sondajespt.com/pavimento-flexivel/)
+- [Pavimento Rigido](https://uberlandia.sondajespt.com/pavimento-rigido/)
+- [Permeabilidade In Situ](https://uberlandia.sondajespt.com/permeabilidade-in-situ/)
+- [Pocos Inspecao](https://uberlandia.sondajespt.com/pocos-inspecao/)
+- [Radiers](https://uberlandia.sondajespt.com/radiers/)
+- [Refracao Sismica](https://uberlandia.sondajespt.com/refracao-sismica/)
+- [Resistividade](https://uberlandia.sondajespt.com/resistividade/)
+- [Sapatas](https://uberlandia.sondajespt.com/sapatas/)
+- [Sismica](https://uberlandia.sondajespt.com/sismica/)
+- [Sondagens Spt](https://uberlandia.sondajespt.com/sondagens-spt/)
+- [Taludes](https://uberlandia.sondajespt.com/taludes/)
+- [Triaxial](https://uberlandia.sondajespt.com/triaxial/)
+- [Tuneis Solo Mole](https://uberlandia.sondajespt.com/tuneis-solo-mole/)
+- [Vibrocompactacao](https://uberlandia.sondajespt.com/vibrocompactacao/)
+
+## Contact
+- Website: https://uberlandia.sondajespt.com/
+
+## About
+This site provides geotechnical engineering services in Uberlandia, Brasil.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).

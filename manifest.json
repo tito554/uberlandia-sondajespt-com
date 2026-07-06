@@ -1,0 +1,20 @@
+{
+  "name": "Sondajespt",
+  "short_name": "Sondajespt",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1E3A8A",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "pt",
+  "orientation": "portrait",
+  "scope": "/",
+  "description": "Serviços geotécnicos profissionais em Uberlândia, Brasil. Estudos de solo, ensaios e consultoria técnica.",
+  "id": "/uberlandia-1366"
+}
